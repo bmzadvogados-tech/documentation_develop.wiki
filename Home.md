@@ -5,8 +5,10 @@
 ## 📌 Status exemplo de projetos
 | Projeto | Status | Tech Stack | Último Deploy |
 | :--- | :--- | :--- | :--- |
-| **Plataforma TCC** | 🟡 Em Desenv. | Laravel + Vue.js | 20/11/2025 |
-| **Automações n8n** | 🟢 Ativo | n8n + PostgreSQL | N/A |
+| **Plataforma Y** | 🔴 Não Iniciado | React + python | N/A |
+| **Plataforma X** | 🟡 Em Desenv. | Laravel + Vue.js | dd/MM/YYYY |
+| **Automações n8n** | 🟢 Ativo | n8n + Integrações | dd/MM/yyyy |
+
 
 ## 🗺️ Por onde começar?
 1. **Novos Devs:** Leia o [[Onboarding / Setup Inicial]].
