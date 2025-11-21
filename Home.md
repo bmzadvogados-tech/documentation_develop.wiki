@@ -1,6 +1,5 @@
 ## 🏠 Geral
 * [[Home]]
-* [[Onboarding / Setup Inicial]]
 
 ## 🚀 Big Projects
 * [[Projeto 1 - Plataforma RH]]
