@@ -1,6 +1,7 @@
 ## 🏠 Geral
 * [[Home]]
 * [[Onboarding / Setup Inicial]]
+* [[Modelo de Branch / Git Flow]]
 
 ## 🚀 Big Projects
 * [[Projeto 1 - Plataforma RH]]
