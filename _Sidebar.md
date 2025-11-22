@@ -6,9 +6,11 @@
 ## 🚀 Big Projects
 * [[Projeto 1 - Plataforma RH]]
 
+
 ## ⚡ Automação (n8n)
 * [[n8n - Visão Geral]]
-* [[Workflow: X]]
+* [[Workflow: Automação Jusbrasil]]
+
 
 ## 📚 Recursos
 * [[Snippets Úteis]]
